@@ -1,0 +1,142 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.lista {
+    background: #fff;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.menu li {
+    display: inline-block;
+    margin: 0 20px;
+}
+.menu a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+.menu a:hover {
+    color: #00c896;
+}
+
+.apresentacao-projetos-titulo {
+    text-align: center;
+    padding: 50px 10%;
+}
+.apresentacao-projetos-titulo h1 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+    display: inline-block;
+    border-bottom: 3px solid #00c896;
+}
+.apresentacao-projetos-titulo p {
+    color: #555;
+    font-size: 1.1rem;
+    margin-top: 10px;
+}
+
+.apresentacao-projeto {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    flex-wrap: wrap;
+}
+
+.projeto-invertido {
+    flex-direction: row-reverse;
+}
+
+.texto-projeto {
+    flex: 1;
+    min-width: 280px;
+    padding-right: 40px;
+}
+.texto-projeto h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+    color: #00c896;
+}
+.texto-projeto p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.foto-projeto {
+    flex: 1;
+    text-align: center;
+}
+.foto-projeto img {
+    width: 350px;
+    max-width: 100%;
+    border-radius: 12px;
+    object-fit: cover;
+    transition: transform 0.3s;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1); /* sombra leve */
+}
+.foto-projeto img:hover {
+    transform: scale(1.05);
+}
+
+.entre-em-contato {
+    text-align: center;
+    padding: 60px 0 40px;
+}
+
+.botao-final {
+    background: #00c896;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+    display: inline-block;
+}
+.botao-final:hover {
+    background: #00a87b;
+    transform: scale(1.05);
+}
+
+.rodape {
+    background: #eee;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .apresentacao-projeto,
+    .projeto-invertido {
+        flex-direction: column;
+        padding: 40px 20px;
+        text-align: center;
+    }
+    .texto-projeto {
+        padding: 0;
+    }
+    .texto-projeto h2 {
+        margin-top: 20px;
+    }
+    .foto-projeto img {
+        width: 260px;
+    }
+}

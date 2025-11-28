@@ -1,0 +1,115 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.lista {
+    background: #fff;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.menu li {
+    display: inline-block;
+    margin: 0 20px;
+}
+.menu a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+.menu a:hover {
+    color: #00c896;
+}
+
+.apresentacao {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px 10%;
+    flex-wrap: wrap;
+    flex: 1;
+}
+
+.texto {
+    flex: 1;
+    min-width: 280px;
+}
+.texto h2 {
+    font-size: 1.8rem;
+    margin-bottom: 15px;
+}
+.texto p {
+    font-size: 1.1rem;
+    margin-bottom: 25px;
+}
+
+.botao-container {
+    text-align: left;
+}
+.botao {
+    background: #00c896;
+    color: #fff;
+    padding: 12px 28px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+    text-decoration: none; 
+    display: inline-block;
+}
+.botao:hover {
+    background: #00a87b;
+    transform: scale(1.05);
+}
+
+.foto {
+    flex: 1;
+    text-align: center;
+}
+.foto img {
+    width: 240px;
+    height: 240px;
+    border-radius: 50%;
+    border: 4px solid #00c896;
+    box-shadow: 0 0 20px rgba(0,200,150,0.4);
+    object-fit: cover;
+    transition: transform 0.3s;
+}
+.foto img:hover {
+    transform: scale(1.07);
+}
+
+.rodape {
+    background: #eee;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .apresentacao {
+        flex-direction: column-reverse;
+        text-align: center;
+    }
+    .foto img {
+        width: 180px;
+        height: 180px;
+    }
+    .botao-container {
+        text-align: center;
+    }
+}

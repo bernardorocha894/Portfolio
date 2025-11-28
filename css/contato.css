@@ -1,0 +1,113 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+body {
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.lista {
+    background: #fff;
+    padding: 15px 0;
+    text-align: center;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.menu li {
+    display: inline-block;
+    margin: 0 20px;
+}
+.menu a {
+    color: #333;
+    text-decoration: none;
+    font-weight: 500;
+}
+.menu a:hover {
+    color: #00c896;
+}
+
+.contato-container {
+    max-width: 800px;
+    margin: 50px auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+.contato-container h1 {
+    text-align: center;
+    margin-bottom: 30px;
+    font-size: 2rem;
+    color: #222;
+}
+
+.contato-box {
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+.contato-box p {
+    font-size: 1.2rem;
+    padding: 15px;
+    background: #f1fef8;
+    border-left: 5px solid #00c896;
+    border-radius: 10px;
+}
+
+.contato-box a {
+    text-decoration: none;
+    color: #009e78;
+    font-weight: 600;
+}
+
+.contato-box a:hover {
+    text-decoration: underline;
+}
+
+.voltar-btn {
+    display: block;
+    text-align: center;
+    width: 200px;
+    margin: 40px auto 0;
+    padding: 12px 28px;
+    background: #00c896;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.voltar-btn:hover {
+    background: #00a87b;
+    transform: scale(1.05);
+}
+
+.rodape {
+    background: #eee;
+    text-align: center;
+    padding: 25px 10px;
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: auto;
+}
+
+@media (max-width: 768px) {
+    .contato-container {
+        margin: 20px;
+        padding: 25px;
+    }
+
+    .contato-box p {
+        font-size: 1rem;
+    }
+}
